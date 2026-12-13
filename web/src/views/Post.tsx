@@ -13,6 +13,7 @@ import {
   parsePrice,
   YEAR_OPTIONS,
 } from '../utils.ts'
+import { preparePhoto } from '@proappstore/sdk'
 import { app, dbQuery } from '../sdk.ts'
 import { BackButton, CenterMessage, Field } from '../shared.tsx'
 
@@ -143,8 +144,8 @@ export function PostView({
     try {
       for (const file of uploads) {
         try {
-          const path = imagePathFor(idRef.current, file.name)
-          const result = await app.storage.uploadPublic(path, file, file.type)
+          const photo = await preparePhoto(file)
+          const result = await app.storage.uploadPublic(imagePathFor(idRef.current), photo, photo.type)
           setPhotos(p => [...p, result.url])
         } catch (e) {
           setError('Upload failed: ' + (e as Error).message)

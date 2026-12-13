@@ -43,9 +43,8 @@ export function isSafeUrl(s: string | null | undefined): s is string {
   }
 }
 
-export function imagePathFor(listingId: string, filename: string): string {
-  const ext = filename.match(/\.([a-z0-9]+)$/i)?.[1]?.toLowerCase() || 'jpg'
-  return `listings/${listingId}/${crypto.randomUUID()}.${ext}`
+export function imagePathFor(listingId: string): string {
+  return `listings/${listingId}/${crypto.randomUUID()}.jpg`
 }
 
 const CURRENT_YEAR = new Date().getFullYear()

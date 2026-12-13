@@ -15,8 +15,8 @@ importers:
   web:
     dependencies:
       '@proappstore/sdk':
-        specifier: ^1.10.0
-        version: 1.10.0(react@19.2.6)
+        specifier: ^1.16.130
+        version: 1.16.130(react@19.2.6)
       react:
         specifier: ^19.2.5
         version: 19.2.6
@@ -630,9 +630,6 @@ packages:
       '@noble/hashes':
         optional: true
 
-  '@freeappstore/sdk@0.7.1':
-    resolution: {integrity: sha512-yxcNe2oVM+ZJf7Lj5odFeQtkXZBMfyT/fR7Tq7XBlOvFSqfXNtmNNiJGuqCHKal/NTNaUcdkEzNkKYlaNzkI/w==}
-
   '@isaacs/cliui@9.0.0':
     resolution: {integrity: sha512-AokJm4tuBHillT+FpMtxQ60n8ObyXBatq7jD2/JA9dxbDDokKQm8KMht5ibGzLVU9IJDIKK4TPKgMHEYMn3lMg==}
     engines: {node: '>=18'}
@@ -665,8 +662,8 @@ packages:
   '@oxc-project/types@0.130.0':
     resolution: {integrity: sha512-ibD2usx9JRu7f5pu2tMKMI4cpA4NgXJQoYRP4pQ7Pxmn1l6k/53qWtQWZayhYy3X4QZkt90Ot+mJEaeXouio6Q==}
 
-  '@proappstore/sdk@1.10.0':
-    resolution: {integrity: sha512-Qr985ROasck0V6ZIpSIFGyEVC8EmCUPQzMJtqRKkbzw7QTmtWTgSKo8qlNB/P7yewcRbrx7fIqHtmfVDVVWDoQ==}
+  '@proappstore/sdk@1.16.130':
+    resolution: {integrity: sha512-KwmjddsB3/rxjX5Iro9rSMCsa78J9F/8XjdA0jpZp8w6xB6LOC1KbZhwN5QgYfrYXJyQeY2y3GsfIg3sa290Lw==}
     peerDependencies:
       react: ^18.0.0 || ^19.0.0
     peerDependenciesMeta:
@@ -3090,8 +3087,6 @@ snapshots:
 
   '@exodus/bytes@1.16.0': {}
 
-  '@freeappstore/sdk@0.7.1': {}
-
   '@isaacs/cliui@9.0.0': {}
 
   '@jridgewell/gen-mapping@0.3.13':
@@ -3127,9 +3122,7 @@ snapshots:
 
   '@oxc-project/types@0.130.0': {}
 
-  '@proappstore/sdk@1.10.0(react@19.2.6)':
-    dependencies:
-      '@freeappstore/sdk': 0.7.1
+  '@proappstore/sdk@1.16.130(react@19.2.6)':
     optionalDependencies:
       react: 19.2.6
 
