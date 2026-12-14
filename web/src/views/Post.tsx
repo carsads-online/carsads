@@ -145,8 +145,8 @@ export function PostView({
       for (const file of uploads) {
         try {
           const photo = await preparePhoto(file)
-          const result = await app.storage.uploadPublic(imagePathFor(idRef.current), photo, photo.type)
-          setPhotos(p => [...p, result.url])
+          const { key } = await app.storage.uploadUserPublic(imagePathFor(idRef.current), photo, photo.type)
+          setPhotos(p => [...p, app.storage.publicUrl(key)])
         } catch (e) {
           setError('Upload failed: ' + (e as Error).message)
         } finally {
